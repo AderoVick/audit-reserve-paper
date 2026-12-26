@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keep now or wait? A reproduction and extension of the Audit Reserve lab | Victor Odhiambo Adero</title>
+  <meta name="description" content="{{og_description}}">
+  <meta name="author" content="Victor Odhiambo Adero">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="{{base_url}}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{base_url}}">
+  <meta property="og:title" content="Keep now or wait? Which records to retain before a recording error is resolved">
+  <meta property="og:description" content="{{og_description}}">
+  <meta property="og:image" content="{{base_url}}figures/fig1_example.png">
+  <meta property="og:image:alt" content="Plans against channel histories in the Audit Reserve example">
+{{head_extra}}
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "{{base_url}}#paper",
+  "name": "{{paper_title}}",
+  "headline": "Keep now or wait?",
+  "url": "{{base_url}}paper.html",
+  "datePublished": "{{date_iso}}",
+  "author": {
+    "@type": "Person",
+    "@id": "https://aderovick.github.io/portfolio/#victor",
+    "name": "Victor Odhiambo Adero",
+    "sameAs": "https://orcid.org/0009-0004-9707-9954"
+  },
+  "inLanguage": "en",
+  "creativeWorkStatus": "Working paper",
+  "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "{{paper_doi}}"},
+  "sameAs": "https://doi.org/{{paper_doi}}",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isBasedOn": ["{{lab_repo}}", "{{repo_url}}"],
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "{{base_url}}paper.pdf"
+  },
+  "image": "{{base_url}}figures/fig1_example.png"
+}
+  </script>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<nav class="top" aria-label="Site">
+  <div class="wide">
+    <a href="https://aderovick.github.io/">AderoVick · Victor Odhiambo Adero</a>
+    <div class="links"><a href="index.html" aria-current="page">Overview</a><a href="paper.html">Article</a><a href="{{lab_url}}">Lab</a><a href="https://aderovick.github.io/research/">All research</a></div>
+  </div>
+</nav>
+<header class="paper wrap">
+  <div class="kicker">Working paper · Reproduction and extension</div>
+  <h1>Keep now or wait?</h1>
+  <p class="deck">Which records should you keep while a recording error is still unresolved? An exact reanalysis of the Audit Reserve lab.</p>
+  <p class="meta">Victor Odhiambo Adero · Independent statistician · {{date_text}} · <a href="https://orcid.org/0009-0004-9707-9954">ORCID</a> · <a href="https://doi.org/{{paper_doi}}">DOI {{paper_doi}}</a></p>
+  <div class="actions">
+    <a class="btn primary" href="paper.html">Read the article</a>
+    <a class="btn" href="paper.pdf">PDF</a>
+    <a class="btn" href="{{lab_url}}">Open the lab</a>
+    <a class="btn" href="{{repo_url}}">Code and data</a>
+  </div>
+</header>
+<main class="wrap">
+  <div class="tiles" role="list">
+    <div class="tile" role="listitem"><strong>{{st_gain8}} ± {{st_gain8_se}}</strong><span>histories of 32 gained by choosing after reconciliation, mean of 100 cases at 8%, with its Monte Carlo standard error</span></div>
+    <div class="tile" role="listitem"><strong>{{oc_lim105}}%</strong><span>chance of passing one prespecified observed-rate check with {{oc_n}} independent binomial trials at an 8% miss rate</span></div>
+    <div class="tile" role="listitem"><strong>{{e1b_share}}%</strong><span>of 2,000 unequal swap-probability priors for which the plan that covers most histories is still the best plan</span></div>
+  </div>
+
+  <section class="abstract" aria-label="Abstract">
+    <p>{{abstract_html}}</p>
+  </section>
+
+  <figure class="figure">
+    <img src="figures/fig1_example.png" alt="Grid of the {{ex_cover_nonzero}} archive plans that pass in at least one of 32 channel histories, with summary rows for waiting and for separate checks" width="{{fig1_w}}" height="{{fig1_h}}" loading="lazy">
+    <figcaption><b>The lab's example at an 8% ceiling.</b> Each row is a plan that passes all three checks in at least one history, best first. The best plan chosen now covers {{ex_fixed}} histories, waiting covers {{ex_adaptive}}, and separate checks would suggest {{ex_separate}}.</figcaption>
+  </figure>
+
+  <h2>What the article does</h2>
+  <ol>
+    <li><strong>Formalises</strong> the lab as a scenario-based two-stage decision: here-and-now and wait-and-see coverage, the value of perfect information under specified probabilities, and joint versus individual constraints.</li>
+    <li><strong>Reproduces</strong> every published number with an independent Python implementation, including the example draw for draw and the 800-run study byte for byte.</li>
+    <li><strong>Extends</strong> the analysis with exact enumerations over weights on histories, the pass rule as a statistical test, the generator and the number of bays.</li>
+  </ol>
+
+  <p><strong>Use of AI tools.</strong> An AI assistant helped draft the code, figures and text. The reproduction scripts compare the results with fingerprints of the published lab files.</p>
+  <h2>Reproduce it</h2>
+  <pre><code>pip install -r requirements.txt
+python repro/reproduce.py        # 8 checks against the published lab, about 3 s
+python experiments/extend.py     # run the extensions, about {{ext_minutes}} min on one core
+python experiments/make_figures.py
+python experiments/build_paper.py</code></pre>
+
+  <h2>Cite</h2>
+  <p>Adero, V. O. (2026). <em>{{paper_title}}</em>. Working paper. <a href="https://doi.org/{{paper_doi}}">https://doi.org/{{paper_doi}}</a> · <a href="citation.bib" download>BibTeX</a></p>
+</main>
+<footer>
+  <div class="wrap">© 2026 <a href="https://aderovick.github.io/portfolio/">Victor Odhiambo Adero</a>. Text CC BY 4.0, code MIT. All data are synthetic. · <a href="https://aderovick.github.io/#contact">Contact</a></div>
+</footer>
+</body>
+</html>

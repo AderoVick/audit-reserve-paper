@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keep now or wait? A reproduction and extension of the Audit Reserve lab | Victor Odhiambo Adero</title>
+  <meta name="description" content="An exact reproduction of the Audit Reserve lab. Choosing logs now covers 9 of 32 possible histories. Waiting covers 23. The study tests alternatives to equal weighting and observed-rate thresholds.">
+  <meta name="author" content="Victor Odhiambo Adero">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://aderovick.github.io/audit-reserve-paper/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aderovick.github.io/audit-reserve-paper/">
+  <meta property="og:title" content="Keep now or wait? Which records to retain before a recording error is resolved">
+  <meta property="og:description" content="An exact reproduction of the Audit Reserve lab. Choosing logs now covers 9 of 32 possible histories. Waiting covers 23. The study tests alternatives to equal weighting and observed-rate thresholds.">
+  <meta property="og:image" content="https://aderovick.github.io/audit-reserve-paper/figures/fig1_example.png">
+  <meta property="og:image:alt" content="Plans against channel histories in the Audit Reserve example">
+  <meta name="citation_title" content="Keep now or wait? Reproducing and extending an exact analysis of which records to retain before a recording error is resolved">
+  <meta name="citation_doi" content="10.5281/zenodo.25656701">
+  <meta name="citation_author" content="Adero, Victor Odhiambo">
+  <meta name="citation_author_orcid" content="https://orcid.org/0009-0004-9707-9954">
+  <meta name="citation_publication_date" content="2026/12/26">
+  <meta name="citation_technical_report_institution" content="AderoVick working papers">
+  <meta name="citation_language" content="en">
+  <meta name="citation_keywords" content="record retention; decision under uncertainty; value of information; wait-and-see; chance constraints; scenario optimisation; acceptance sampling; Clopper-Pearson bound; reproducibility">
+  <meta name="citation_abstract_html_url" content="https://aderovick.github.io/audit-reserve-paper/">
+  <meta name="citation_fulltext_html_url" content="https://aderovick.github.io/audit-reserve-paper/paper.html">
+  <meta name="citation_pdf_url" content="https://aderovick.github.io/audit-reserve-paper/paper.pdf">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://aderovick.github.io/audit-reserve-paper/#paper",
+  "name": "Keep now or wait? Reproducing and extending an exact analysis of which records to retain before a recording error is resolved",
+  "headline": "Keep now or wait?",
+  "url": "https://aderovick.github.io/audit-reserve-paper/paper.html",
+  "datePublished": "2026-12-26",
+  "author": {
+    "@type": "Person",
+    "@id": "https://aderovick.github.io/portfolio/#victor",
+    "name": "Victor Odhiambo Adero",
+    "sameAs": "https://orcid.org/0009-0004-9707-9954"
+  },
+  "inLanguage": "en",
+  "creativeWorkStatus": "Working paper",
+  "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.25656701"},
+  "sameAs": "https://doi.org/10.5281/zenodo.25656701",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isBasedOn": ["https://github.com/AderoVick/audit-retention-lab", "https://github.com/AderoVick/audit-reserve-paper"],
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://aderovick.github.io/audit-reserve-paper/paper.pdf"
+  },
+  "image": "https://aderovick.github.io/audit-reserve-paper/figures/fig1_example.png"
+}
+  </script>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<nav class="top" aria-label="Site">
+  <div class="wide">
+    <a href="https://aderovick.github.io/">AderoVick · Victor Odhiambo Adero</a>
+    <div class="links"><a href="index.html" aria-current="page">Overview</a><a href="paper.html">Article</a><a href="https://aderovick.github.io/audit-retention-lab/">Lab</a><a href="https://aderovick.github.io/research/">All research</a></div>
+  </div>
+</nav>
+<header class="paper wrap">
+  <div class="kicker">Working paper · Reproduction and extension</div>
+  <h1>Keep now or wait?</h1>
+  <p class="deck">Which records should you keep while a recording error is still unresolved? An exact reanalysis of the Audit Reserve lab.</p>
+  <p class="meta">Victor Odhiambo Adero · Independent statistician · 26 December 2026 · <a href="https://orcid.org/0009-0004-9707-9954">ORCID</a> · <a href="https://doi.org/10.5281/zenodo.25656701">DOI 10.5281/zenodo.25656701</a></p>
+  <div class="actions">
+    <a class="btn primary" href="paper.html">Read the article</a>
+    <a class="btn" href="paper.pdf">PDF</a>
+    <a class="btn" href="https://aderovick.github.io/audit-retention-lab/">Open the lab</a>
+    <a class="btn" href="https://github.com/AderoVick/audit-reserve-paper">Code and data</a>
+  </div>
+</header>
+<main class="wrap">
+  <div class="tiles" role="list">
+    <div class="tile" role="listitem"><strong>11.57 ± 0.55</strong><span>histories of 32 gained by choosing after reconciliation, mean of 100 cases at 8%, with its Monte Carlo standard error</span></div>
+    <div class="tile" role="listitem"><strong>53%</strong><span>chance of passing one prespecified observed-rate check with 105 independent binomial trials at an 8% miss rate</span></div>
+    <div class="tile" role="listitem"><strong>34.5%</strong><span>of 2,000 unequal swap-probability priors for which the plan that covers most histories is still the best plan</span></div>
+  </div>
+
+  <section class="abstract" aria-label="Abstract">
+    <p>Storage limits can force a choice of records before a recording error is resolved. In the Audit Reserve lab, five test bays have three shift logs each, space for one log per bay, uncertain channel orders and three pooled miss-rate checks. Of 32 possible histories, the best fixed selection passes in 9. Choosing after the order is known covers 23. Allowing a different plan for each check suggests 24. I prove the ordering of these coverage counts and reproduce both study tables byte for byte in Python. Counting gives histories equal decision weights without establishing their likelihoods. With unequal swap probabilities across bays, the count-optimal plan remained optimal for 34.5% of 2,000 priors in the example. The lab checks an observed rate. Under a binomial model, a process exactly at the 8% ceiling passes one prespecified 105-reading check 53% of the time. With a one-sided 95% confidence bound, mean coverage at 8% fell to 0.07 of 32 histories for fixed plans and 0.12 for adaptive plans. The gain from waiting peaks at a ceiling of 8.5%, near the generator's median miss rate of 9.4%. It falls from 11.57 to 2.74 histories when each log has a 30% chance of depending on channel order, and grows from 17.2% to 51.6% of histories as the number of bays rises from three to eight. All cases are synthetic.</p>
+  </section>
+
+  <figure class="figure">
+    <img src="figures/fig1_example.png" alt="Grid of the 98 archive plans that pass in at least one of 32 channel histories, with summary rows for waiting and for separate checks" width="1866" height="1091" loading="lazy">
+    <figcaption><b>The lab's example at an 8% ceiling.</b> Each row is a plan that passes all three checks in at least one history, best first. The best plan chosen now covers 9 histories, waiting covers 23, and separate checks would suggest 24.</figcaption>
+  </figure>
+
+  <h2>What the article does</h2>
+  <ol>
+    <li><strong>Formalises</strong> the lab as a scenario-based two-stage decision: here-and-now and wait-and-see coverage, the value of perfect information under specified probabilities, and joint versus individual constraints.</li>
+    <li><strong>Reproduces</strong> every published number with an independent Python implementation, including the example draw for draw and the 800-run study byte for byte.</li>
+    <li><strong>Extends</strong> the analysis with exact enumerations over weights on histories, the pass rule as a statistical test, the generator and the number of bays.</li>
+  </ol>
+
+  <p><strong>Use of AI tools.</strong> An AI assistant helped draft the code, figures and text. The reproduction scripts compare the results with fingerprints of the published lab files.</p>
+  <h2>Reproduce it</h2>
+  <pre><code>pip install -r requirements.txt
+python repro/reproduce.py        # 8 checks against the published lab, about 3 s
+python experiments/extend.py     # run the extensions, about 3.5 min on one core
+python experiments/make_figures.py
+python experiments/build_paper.py</code></pre>
+
+  <h2>Cite</h2>
+  <p>Adero, V. O. (2026). <em>Keep now or wait? Reproducing and extending an exact analysis of which records to retain before a recording error is resolved</em>. Working paper. <a href="https://doi.org/10.5281/zenodo.25656701">https://doi.org/10.5281/zenodo.25656701</a> · <a href="citation.bib" download>BibTeX</a></p>
+</main>
+<footer>
+  <div class="wrap">© 2026 <a href="https://aderovick.github.io/portfolio/">Victor Odhiambo Adero</a>. Text CC BY 4.0, code MIT. All data are synthetic. · <a href="https://aderovick.github.io/#contact">Contact</a></div>
+</footer>
+</body>
+</html>

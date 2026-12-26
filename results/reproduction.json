@@ -1,0 +1,53 @@
+{
+  "scenarios_sha256": "cd36deef32b44d734f7e5dc090c33b4a62a5f998f7d0c488bb8b50f2e5d4d521",
+  "fixed": 9,
+  "adaptive": 23,
+  "separate": 24,
+  "universal": 0,
+  "best": [
+    0,
+    1,
+    2,
+    2,
+    0
+  ],
+  "ties": 1,
+  "plans": 243,
+  "histories": 32,
+  "classes": {
+    "pass": 9,
+    "alternate": 14,
+    "conflict": 1,
+    "unreachable": 8
+  },
+  "counterexample": {
+    "00000": [
+      "7/108",
+      "17/87",
+      "12/111"
+    ],
+    "01210": [
+      "7/100",
+      "7/92",
+      "9/110"
+    ],
+    "00210": [
+      "6/99",
+      "11/90",
+      "9/114"
+    ]
+  },
+  "conflict_01000": true,
+  "replicates_sha256": "6e04a5078fb4c76dd76b2e3ada39327d349d150a4be778fe4f12796d45d9b672",
+  "sensitivity_sha256": "00fd1b2e0738f1013239c5a183b7aacc54e8f233e067e8be66bdee8514553209",
+  "checks": {
+    "example case, draw for draw": true,
+    "9 / 23 / 24 histories at 8%": true,
+    "unique best plan Dawn, Noon, Dusk, Dusk, Dawn": true,
+    "tile classes 9 / 14 / 1 / 8": true,
+    "history 01000 is a conflict": true,
+    "README counterexample table": true,
+    "replicates.csv, 800 runs, byte for byte": true,
+    "sensitivity.csv byte for byte": true
+  }
+}

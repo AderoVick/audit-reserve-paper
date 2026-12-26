@@ -1,0 +1,18 @@
+{
+  "title": "Keep now or wait?",
+  "summary": "A working paper on the Audit Reserve lab. A Python reimplementation reproduces the published tables and tests how decisions about record retention change with history weights, statistical pass rules and the design of the simulated cases.",
+  "category": "Research",
+  "websiteUrl": "https://aderovick.github.io/audit-reserve-paper/",
+  "appUrl": "https://aderovick.github.io/audit-retention-lab/",
+  "status": "Working paper",
+  "featured": false,
+  "topics": [
+    "Decision Analysis",
+    "Value of Information",
+    "Stochastic Programming",
+    "Acceptance Sampling",
+    "Reproducibility",
+    "Python"
+  ],
+  "paperDoi": "10.5281/zenodo.25656701"
+}

@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this code or the findings, please cite the article as below."
+title: "Keep now or wait? Reproducing and extending an exact analysis of which records to retain before a recording error is resolved"
+authors:
+  - family-names: Adero
+    given-names: Victor Odhiambo
+    orcid: "https://orcid.org/0009-0004-9707-9954"
+version: 1.0.0
+date-released: 2026-12-26
+repository-code: "https://github.com/AderoVick/audit-reserve-paper"
+url: "https://aderovick.github.io/audit-reserve-paper/"
+license: MIT
+preferred-citation:
+  type: report
+  doi: "10.5281/zenodo.25656701"
+  license: CC-BY-4.0
+  title: "Keep now or wait? Reproducing and extending an exact analysis of which records to retain before a recording error is resolved"
+  authors:
+    - family-names: Adero
+      given-names: Victor Odhiambo
+      orcid: "https://orcid.org/0009-0004-9707-9954"
+  year: 2026
+  url: "https://aderovick.github.io/audit-reserve-paper/paper.html"
+  institution:
+    name: "AderoVick working papers"
+references:
+  - type: software
+    title: "Audit Reserve"
+    authors:
+      - family-names: Adero
+        given-names: Victor Odhiambo
+    repository-code: "https://github.com/AderoVick/audit-retention-lab"
+    url: "https://aderovick.github.io/audit-retention-lab/"
+keywords:
+  - record retention
+  - decision under uncertainty
+  - value of information
+  - wait-and-see
+  - chance constraints
+  - scenario optimisation
+  - acceptance sampling
+  - reproducibility

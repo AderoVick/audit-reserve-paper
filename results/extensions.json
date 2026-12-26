@@ -1,0 +1,357 @@
+{
+  "e1_example": {
+    "segments": [
+      {
+        "plan": "01220",
+        "q_from": 0.01,
+        "q_to": 0.61
+      },
+      {
+        "plan": "12021",
+        "q_from": 0.62,
+        "q_to": 0.99
+      }
+    ],
+    "n_optimal_plans": 2,
+    "at_half": {
+      "best_fixed": 0.28125,
+      "adaptive": 0.71875,
+      "evpi": 0.4375
+    },
+    "evpi_max": 0.5478075136,
+    "evpi_max_q": 0.62,
+    "evpi_min": 0.009998039799999803,
+    "evpi_min_q": 0.01,
+    "count_plan_loss_max": 0.9604960099999998,
+    "count_plan_loss_max_q": 0.99,
+    "count_plan_optimal_q": [
+      0.01,
+      0.61
+    ]
+  },
+  "e1_example_bayq": {
+    "share_count_plan_optimal": 0.345,
+    "mean_loss": 0.0923287669617681,
+    "p95_loss": 0.33343095809540085,
+    "max_loss": 0.5746594816560613,
+    "mean_evpi": 0.3402148709909972,
+    "min_evpi": 0.04826034192880968,
+    "max_evpi": 0.6732810076376765,
+    "n_plans_ever_optimal": 17
+  },
+  "e1_study_bayq": {
+    "cases": 100,
+    "cases_with_fixed_gt0": 98,
+    "median_share_count_plan_optimal": 0.2935,
+    "cases_count_plan_always_optimal": 1,
+    "mean_of_mean_loss": 0.10340860885661142,
+    "max_loss": 0.8832232408119058,
+    "mean_of_mean_evpi": 0.2602215362291424,
+    "cases_with_ties": 27
+  },
+  "e2_oc": {
+    "90": {
+      "k_point": 7,
+      "k_cp": 2,
+      "pass_at_limit_point": 0.5677601178173022,
+      "pass_at_10_point": 0.31148696856296243,
+      "pass_at_12_point": 0.1400591430484366,
+      "pass_at_4_point": 0.9721119114082155,
+      "pass_at_limit_cp": 0.021537152770893762,
+      "pass_at_4_cp": 0.2969701629525008,
+      "pass_at_2_cp": 0.7311749950890147
+    },
+    "105": {
+      "k_point": 8,
+      "k_cp": 3,
+      "pass_at_limit_point": 0.5346175645582599,
+      "pass_at_10_point": 0.26608557305207003,
+      "pass_at_12_point": 0.10434816704675293,
+      "pass_at_4_point": 0.974808160174719,
+      "pass_at_limit_cp": 0.02753910478548936,
+      "pass_at_4_cp": 0.390860376171492,
+      "pass_at_2_cp": 0.8403769619040431
+    },
+    "130": {
+      "k_point": 10,
+      "k_cp": 5,
+      "pass_at_limit_point": 0.5310826424346544,
+      "pass_at_10_point": 0.23809555319982087,
+      "pass_at_12_point": 0.0785196539754287,
+      "pass_at_4_point": 0.9843905492263268,
+      "pass_at_limit_cp": 0.046734466240582195,
+      "pass_at_4_cp": 0.5802156376616151,
+      "pass_at_2_cp": 0.9527421220627065
+    }
+  },
+  "e2_sample_size": {
+    "p2_power80": 95,
+    "p2_power95": 129,
+    "p4_power80": 224,
+    "p4_power95": 374,
+    "p6_power80": 1019,
+    "p6_power95": 1763
+  },
+  "e2_example_cp": {
+    "5": {
+      "fixed": 0,
+      "adaptive": 0,
+      "separate": 0,
+      "universal": 0
+    },
+    "6": {
+      "fixed": 0,
+      "adaptive": 0,
+      "separate": 0,
+      "universal": 0
+    },
+    "7": {
+      "fixed": 0,
+      "adaptive": 0,
+      "separate": 1,
+      "universal": 0
+    },
+    "8": {
+      "fixed": 0,
+      "adaptive": 0,
+      "separate": 4,
+      "universal": 0
+    },
+    "9": {
+      "fixed": 0,
+      "adaptive": 0,
+      "separate": 8,
+      "universal": 0
+    },
+    "10": {
+      "fixed": 0,
+      "adaptive": 0,
+      "separate": 11,
+      "universal": 0
+    },
+    "11": {
+      "fixed": 2,
+      "adaptive": 4,
+      "separate": 14,
+      "universal": 0
+    },
+    "12": {
+      "fixed": 3,
+      "adaptive": 11,
+      "separate": 19,
+      "universal": 0
+    }
+  },
+  "e2_study_rules": {
+    "cp_8": {
+      "fixed": 0.07,
+      "adaptive": 0.12,
+      "separate": 3.99
+    },
+    "cp_10": {
+      "fixed": 0.69,
+      "adaptive": 1.33,
+      "separate": 14.43
+    },
+    "cp_12": {
+      "fixed": 3.73,
+      "adaptive": 9.17,
+      "separate": 24.74
+    },
+    "cp_15": {
+      "fixed": 16.21,
+      "adaptive": 27.78,
+      "separate": 31.16
+    },
+    "cp_20": {
+      "fixed": 31.55,
+      "adaptive": 32.0,
+      "separate": 32.0
+    },
+    "point_8": {
+      "fixed": 10.17,
+      "adaptive": 21.74,
+      "separate": 29.73
+    },
+    "point_10": {
+      "fixed": 22.46,
+      "adaptive": 30.85,
+      "separate": 31.71
+    },
+    "point_12": {
+      "fixed": 29.97,
+      "adaptive": 31.97,
+      "separate": 31.98
+    },
+    "point_15": {
+      "fixed": 32.0,
+      "adaptive": 32.0,
+      "separate": 32.0
+    },
+    "point_20": {
+      "fixed": 32.0,
+      "adaptive": 32.0,
+      "separate": 32.0
+    }
+  },
+  "e2_generator": {
+    "pooled_rate_mean": 0.0951106383805889,
+    "pooled_rate_q25": 0.07339449541284404,
+    "pooled_rate_median": 0.09433962264150944,
+    "pooled_rate_q75": 0.11650485436893204,
+    "pooled_rate_sd": 0.031169828588391336,
+    "pooled_n_mean": 104.955,
+    "pooled_n_min": 80,
+    "pooled_n_max": 130,
+    "share_n_below_90": 0.011844564471879288
+  },
+  "e3": {
+    "0.0": {
+      "fixed": 24.64,
+      "adaptive": 24.64,
+      "separate": 30.08,
+      "gain": 0.0,
+      "gain_se": 0.0
+    },
+    "0.1": {
+      "fixed": 24.0,
+      "adaptive": 24.36,
+      "separate": 30.24,
+      "gain": 0.36,
+      "gain_se": 0.2134469394477137
+    },
+    "0.2": {
+      "fixed": 22.84,
+      "adaptive": 24.0,
+      "separate": 30.32,
+      "gain": 1.16,
+      "gain_se": 0.32805518136466316
+    },
+    "0.3": {
+      "fixed": 20.86,
+      "adaptive": 23.6,
+      "separate": 29.89,
+      "gain": 2.74,
+      "gain_se": 0.5050492525236994
+    },
+    "0.4": {
+      "fixed": 19.01,
+      "adaptive": 23.42,
+      "separate": 29.97,
+      "gain": 4.41,
+      "gain_se": 0.5979924326402046
+    },
+    "0.5": {
+      "fixed": 17.55,
+      "adaptive": 23.16,
+      "separate": 29.56,
+      "gain": 5.61,
+      "gain_se": 0.5406496279495807
+    },
+    "0.6": {
+      "fixed": 15.84,
+      "adaptive": 22.38,
+      "separate": 29.61,
+      "gain": 6.54,
+      "gain_se": 0.5383138658643467
+    },
+    "0.7": {
+      "fixed": 14.68,
+      "adaptive": 22.19,
+      "separate": 29.57,
+      "gain": 7.51,
+      "gain_se": 0.5666657754003686
+    },
+    "0.8": {
+      "fixed": 13.46,
+      "adaptive": 22.83,
+      "separate": 29.91,
+      "gain": 9.37,
+      "gain_se": 0.5693616840574428
+    },
+    "0.9": {
+      "fixed": 11.83,
+      "adaptive": 22.49,
+      "separate": 29.91,
+      "gain": 10.66,
+      "gain_se": 0.555454132156106
+    },
+    "1.0": {
+      "fixed": 10.17,
+      "adaptive": 21.74,
+      "separate": 29.73,
+      "gain": 11.57,
+      "gain_se": 0.5503451625841714
+    }
+  },
+  "e4": {
+    "peak_ceiling": 8.5,
+    "peak_gain": 12.09,
+    "peak_gain_se": 0.48556849946919717,
+    "relax_peak_ceiling": 6.0,
+    "relax_peak": 16.71,
+    "half_adaptive_ceiling": 7.5,
+    "half_fixed_ceiling": 9.0
+  },
+  "e5": {
+    "3": {
+      "fixed_share": 0.27125,
+      "adaptive_share": 0.44375,
+      "separate_share": 0.7875,
+      "gain_share": 0.1725,
+      "gain_share_se": 0.017747172203258783
+    },
+    "4": {
+      "fixed_share": 0.278125,
+      "adaptive_share": 0.556875,
+      "separate_share": 0.8675,
+      "gain_share": 0.27875,
+      "gain_share_se": 0.01662921929446582
+    },
+    "5": {
+      "fixed_share": 0.3178125,
+      "adaptive_share": 0.679375,
+      "separate_share": 0.9290625,
+      "gain_share": 0.3615625,
+      "gain_share_se": 0.017198286330755357
+    },
+    "6": {
+      "fixed_share": 0.3165625,
+      "adaptive_share": 0.74515625,
+      "separate_share": 0.95875,
+      "gain_share": 0.42859375,
+      "gain_share_se": 0.01559064246581402
+    },
+    "7": {
+      "fixed_share": 0.323359375,
+      "adaptive_share": 0.8028125,
+      "separate_share": 0.975390625,
+      "gain_share": 0.479453125,
+      "gain_share_se": 0.014456230044568452
+    },
+    "8": {
+      "fixed_share": 0.322265625,
+      "adaptive_share": 0.8381640625,
+      "separate_share": 0.9842578125,
+      "gain_share": 0.5158984375,
+      "gain_share_se": 0.014523523587899125
+    }
+  },
+  "e6": {
+    "maximin_best": 0,
+    "plans_with_max_regret_below_1": 0,
+    "histories_no_plan": 9,
+    "plans_covering_zero": 145,
+    "coverage_distribution": {
+      "0": 145,
+      "1": 38,
+      "2": 21,
+      "3": 21,
+      "4": 6,
+      "5": 7,
+      "6": 4,
+      "9": 1
+    }
+  },
+  "seconds": 208.3
+}
