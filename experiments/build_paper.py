@@ -29,6 +29,10 @@ from reserve import make_case, solve  # noqa: E402
 NAME = "audit-reserve-paper"
 BASE_URL = f"https://aderovick.github.io/{NAME}/"
 REPO_URL = f"https://github.com/AderoVick/{NAME}"
+PAPER_DESCRIPTION = (
+    "Which records should an auditor keep when storage is limited? An exact analysis compares "
+    "choosing logs before and after a recording error is resolved."
+)
 LAB_URL = "https://aderovick.github.io/audit-retention-lab/"
 LAB_REPO = "https://github.com/AderoVick/audit-retention-lab"
 PAPER_TITLE = ("Keep now or wait? Reproducing and extending an exact analysis of which records to retain before a "
@@ -373,14 +377,6 @@ def render(md_path: Path) -> tuple[str, str]:
     return out, (first.group(1) if first else "")
 
 
-def plain(fragment: str, limit: int = 300) -> str:
-    text = re.sub(r"<[^>]+>|\\\(|\\\)", "", fragment)
-    text = html.unescape(re.sub(r"\s+", " ", text)).strip()
-    if len(text) > limit:
-        text = text[:limit].rsplit(" ", 1)[0].rstrip(",;:") + "…"
-    return html.escape(text, quote=True)
-
-
 def nav(current: str) -> str:
     items = [("index.html", "Overview"), ("paper.html", "Article"),
              (LAB_URL, "Lab"), ("https://aderovick.github.io/research/", "All research")]
@@ -435,7 +431,7 @@ def main() -> None:
 
     page = (SITE / "page.template.html").read_text(encoding="utf-8")
     paper_html, abstract = render(manuscript)
-    paper = fill(page, dict(v, page_title=PAPER_TITLE, page_description=plain(abstract), page_file="paper.html",
+    paper = fill(page, dict(v, page_title=PAPER_TITLE, page_description=html.escape(PAPER_DESCRIPTION, quote=True), page_file="paper.html",
                             page_pdf="paper.pdf", head_extra=citation_meta(v), nav_links=nav("paper.html"),
                             page_body=paper_html))
     need("{{" not in paper, "docs/paper.html has no unfilled placeholders")
